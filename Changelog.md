@@ -5,7 +5,7 @@
    3. Small Heading: Small changes. A few updates, etc. The most common update. You probably won't see anything beyond new things
 2. Font/ Formatting Key
    1. No format: new feature
-   2. Italics: change in the background, such as moving a folder that doesn't get put on steam. Or removing a requirement that had no effect (so, on steam but negligible).
+   2. Italics: change in the background, such as moving a folder that doesn't get put on steam. Or removing a requirement that had no effect. Or fixing a format error (I.E. forgetting to update a version, so the mod shows an increase in 2 version numbers) (so, on steam but negligible).
    3. Bolded: major change that could easily break things, such as the id's of things changeing, new incompatibilities, ect.
 
 P.S. it's possible my "definitions" of what deserves a specific number might change, and they are kinda flexible. So, there might be changes to the formatting in here as I get "what deserves what" down.
@@ -35,7 +35,7 @@ Added some more to steam description
 Updated FAQ
 _Removed the Super Hero Genes requirement (apparently, the mod "Expanded Biotech Style Genes Framework" has the same features, (Well, on a technicallity they have minute differences, but nothing of gameplay import)_
 
-#V 1.1.1
+### V 1.1.1
 Added "Endling" gene for the Endling: Last of their kind mod
 
 Started work on Wiki
@@ -48,3 +48,17 @@ _Made a document to store ideas for improvments to the steam discussions_
 
 _Decreased size of some icons that where the wrong size_
 _Put all those into "Base Icons", not just the word file with them_
+
+### V 1.1.2
+_Found out I forgot to update the version number. Well, changeing it is a new version, so... it's fixed in 1.1.2_
+_Added a ".branch log" folder so I can keep track of changes done in seperate beta branches, without messing with the changelog_
+_added in folders that will be needed in the future, to allow easier mergeing_
+_made description also mention the steam changelog_
+_added in a debug category for me to easily access genes I'm working on. Hopefully that helps development some_
+_Fixed author to include the The Dynamic Trio_
+**Removed the entire EBSG series as a requirment, as I'm not using those genes as much as I thought. THey are still going to be the most integrated of mods, so... definitly a 100% recommendation!**
+_Altered FAQ and Description to match requirment changes_
+_Added a discussion that is just a list of optional dependencies_
+_Modified the other mod to require the EBSG series_
+_Integrated with Visual Studio for easier coding and updates_
+_Made a note of Vanilla Expanded_
